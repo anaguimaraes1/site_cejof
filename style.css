@@ -1,0 +1,184 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #f5f5f5;
+    color: #333;
+}
+
+header {
+    background: #4b0082;
+    color: white;
+    padding: 2rem;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 2.5rem;
+}
+
+section.hero {
+    background: #eee;
+    padding: 3rem 2rem;
+    text-align: center;
+}
+
+.hero h2 {
+    color: #4b0082;
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.hero p {
+    font-size: 1.1rem;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+section.benefits {
+    padding: 3rem 2rem;
+    background: white;
+}
+
+.benefits h3 {
+    text-align: center;
+    margin-bottom: 2rem;
+    color: #4b0082;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1.5rem;
+}
+
+.card {
+    background: #f0f0ff;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.card h4 {
+    margin-bottom: 0.5rem;
+    color: #333;
+}
+
+.cta {
+    text-align: center;
+    padding: 2rem;
+    background: #4b0082;
+    color: white;
+}
+
+.cta a {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 1rem 2rem;
+    background: #fff;
+    color: #4b0082;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+footer {
+    text-align: center;
+    padding: 1rem;
+    background: #2e003e;
+    color: white;
+    font-size: 0.9rem;
+}
+
+.sobre {
+    padding: 3rem 2rem;
+    background: #fafafa;
+}
+
+.sobre h2 {
+    text-align: center;
+    color: #4b0082;
+    margin-bottom: 1rem;
+}
+
+.sobre h3 {
+    margin-top: 2rem;
+    color: #2e003e;
+}
+
+.sobre p {
+    max-width: 700px;
+    margin: 0 auto 1.5rem auto;
+    font-size: 1.1rem;
+    line-height: 1.6;
+    text-align: center;
+}
+
+.sobre blockquote {
+    background: #f0f0ff;
+    border-left: 5px solid #4b0082;
+    padding: 1rem;
+    max-width: 600px;
+    margin: 2rem auto;
+    font-style: italic;
+}
+
+.materias {
+    color: #ffffff;
+    text-align: center;
+}
+
+.materias h2 {
+    color: #a04cdb;
+    margin-bottom: 2rem;
+}
+
+.materias-lista {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: center;
+}
+
+.materias-lista button {
+    padding: 1rem 2rem;
+    border: none;
+    background: #4b0082;
+    color: white;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.materias-lista button:hover {
+    background: #2e003e;
+}
+
+nav {
+    margin-top: 1rem;
+}
+
+nav a {
+    margin: 0 1rem;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+body.index nav a {
+    color: #a04cdb;
+}
+
+body.materias nav a {
+    color: #a04cdb;
+}
+
+nav a:hover {
+    opacity: 0.7;
+}
